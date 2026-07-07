@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About Jordan Ellis — Front-End Developer</title>
+  <meta name="description" content="Learn about Jordan Ellis's background, experience, and technical skills in accessible front-end development.">
+  <meta name="author" content="Jordan Ellis">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://example.com/about.html">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="About Jordan Ellis — Front-End Developer">
+  <meta property="og:description" content="Learn about Jordan Ellis's background, experience, and technical skills in accessible front-end development.">
+  <meta property="og:url" content="https://example.com/about.html">
+  <meta property="og:image" content="https://example.com/assets/og-image.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About Jordan Ellis — Front-End Developer">
+  <meta name="twitter:description" content="Learn about Jordan Ellis's background, experience, and technical skills in accessible front-end development.">
+
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <div>
+        <a class="brand" href="index.html">
+          Jordan Ellis
+          <span>Front-End Developer</span>
+        </a>
+
+        <button type="button" class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false">
+          Menu
+        </button>
+
+        <nav class="primary-nav" id="primary-navigation" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="social-links" aria-label="Social media">
+        <a href="https://github.com/example" target="_blank" rel="noopener noreferrer">
+          GitHub<span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a href="https://linkedin.com/in/example" target="_blank" rel="noopener noreferrer">
+          LinkedIn<span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section aria-labelledby="about-heading">
+        <p class="eyebrow">About</p>
+        <h1 id="about-heading">Ten years of making the web usable by default.</h1>
+        <p class="lede">
+          I started out fixing tab order on a university intranet and never
+          stopped caring about the parts of a site most visitors never
+          think about. Today I work with product teams to make
+          accessibility a build requirement, not a launch-week scramble.
+        </p>
+      </section>
+
+      <div class="index-rule">Experience</div>
+
+      <section aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Where I've worked</h2>
+        <ol class="timeline">
+          <li>
+            <time datetime="2023">2023 &mdash; Present</time>
+            <h3>Senior Front-End Developer, Northwind Digital</h3>
+            <p>
+              Lead accessibility reviews across four product teams and
+              maintain the shared component library used in production.
+            </p>
+          </li>
+          <li>
+            <time datetime="2020">2020 &mdash; 2023</time>
+            <h3>Front-End Developer, Alder &amp; Finch</h3>
+            <p>
+              Rebuilt the marketing site as a semantic, server-rendered
+              HTML base, cutting page weight by 40% and reaching a 100
+              Lighthouse accessibility score.
+            </p>
+          </li>
+          <li>
+            <time datetime="2018">2018 &mdash; 2020</time>
+            <h3>Junior Developer, Willow Studio</h3>
+            <p>
+              Focused on cross-browser CSS and early WCAG 2.0 audits for
+              small business clients.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <div class="index-rule">Skills</div>
+
+      <section aria-labelledby="skills-heading">
+        <h2 id="skills-heading">What I work with</h2>
+        <ul class="skills-list">
+          <li>Semantic HTML5</li>
+          <li>WCAG 2.2 AA</li>
+          <li>ARIA authoring practices</li>
+          <li>CSS &amp; layout systems</li>
+          <li>JavaScript (ES2023)</li>
+          <li>Screen reader testing</li>
+          <li>Design tokens</li>
+          <li>Automated a11y audits</li>
+        </ul>
+      </section>
+
+      <div class="index-rule">Beyond work</div>
+
+      <section aria-labelledby="beyond-heading">
+        <h2 id="beyond-heading">Off the clock</h2>
+        <p>
+          I mentor junior developers through a local coding bootcamp and
+          contribute accessibility fixes to a handful of open-source
+          component libraries. When I'm not at a keyboard, I'm usually
+          restoring an old bicycle or badly overwatering a windowsill of
+          herbs.
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Jordan Ellis. Built with semantic HTML5.</p>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      &nbsp;&middot;&nbsp;
+      <a href="projects.html">Projects</a>
+      &nbsp;&middot;&nbsp;
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
