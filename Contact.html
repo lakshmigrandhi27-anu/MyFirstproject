@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact Jordan Ellis</title>
+  <meta name="description" content="Get in touch with Jordan Ellis about front-end development, accessibility audits, or collaboration opportunities.">
+  <meta name="author" content="Jordan Ellis">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://example.com/contact.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Jordan Ellis">
+  <meta property="og:description" content="Get in touch about front-end development, accessibility audits, or collaboration opportunities.">
+  <meta property="og:url" content="https://example.com/contact.html">
+  <meta property="og:image" content="https://example.com/assets/og-image.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact Jordan Ellis">
+  <meta name="twitter:description" content="Get in touch about front-end development, accessibility audits, or collaboration opportunities.">
+
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <div>
+        <a class="brand" href="index.html">
+          Jordan Ellis
+          <span>Front-End Developer</span>
+        </a>
+
+        <button type="button" class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false">
+          Menu
+        </button>
+
+        <nav class="primary-nav" id="primary-navigation" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="social-links" aria-label="Social media">
+        <a href="https://github.com/example" target="_blank" rel="noopener noreferrer">
+          GitHub<span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a href="https://linkedin.com/in/example" target="_blank" rel="noopener noreferrer">
+          LinkedIn<span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section aria-labelledby="contact-heading">
+        <p class="eyebrow">Contact</p>
+        <h1 id="contact-heading">Let's talk about your project.</h1>
+        <p class="lede">
+          Every field below is reachable by keyboard alone, labeled for
+          screen readers, and validated with clear, specific error
+          messages. Required fields are marked so you know before you
+          start typing.
+        </p>
+      </section>
+
+      <form class="contact-form" novalidate aria-labelledby="contact-heading">
+        <fieldset>
+          <legend>Your details</legend>
+
+          <div class="form-row">
+            <label for="name">
+              Full name<span class="required-flag" aria-hidden="true">*</span>
+              <span class="visually-hidden">(required)</span>
+            </label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              autocomplete="name"
+              required
+              aria-required="true"
+              aria-invalid="false"
+              aria-describedby="name-error"
+            >
+            <p class="error-message" id="name-error" role="alert">Enter your name.</p>
+          </div>
+
+          <div class="form-row">
+            <label for="email">
+              Email address<span class="required-flag" aria-hidden="true">*</span>
+              <span class="visually-hidden">(required)</span>
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              required
+              aria-required="true"
+              aria-invalid="false"
+              aria-describedby="email-hint email-error"
+            >
+            <p class="hint" id="email-hint">We'll only use this to reply to your message.</p>
+            <p class="error-message" id="email-error" role="alert">Enter a valid email address.</p>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your message</legend>
+
+          <div class="form-row">
+            <label for="reason">Reason for contact</label>
+            <select id="reason" name="reason" autocomplete="off">
+              <option value="project">New project</option>
+              <option value="collaboration">Collaboration</option>
+              <option value="audit">Accessibility audit</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="message">
+              Message<span class="required-flag" aria-hidden="true">*</span>
+              <span class="visually-hidden">(required)</span>
+            </label>
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              required
+              aria-required="true"
+              aria-invalid="false"
+              aria-describedby="message-error"
+            ></textarea>
+            <p class="error-message" id="message-error" role="alert">Enter a message.</p>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn btn-primary">Send message</button>
+
+        <div class="form-status" role="status" aria-live="polite" aria-atomic="true"></div>
+      </form>
+
+      <div class="index-rule">Other ways to reach me</div>
+
+      <section aria-labelledby="alt-contact-heading">
+        <h2 id="alt-contact-heading" class="visually-hidden">Other contact methods</h2>
+        <p>
+          Prefer email directly? Reach me at
+          <a href="mailto:hello@example.com">hello@example.com</a>,
+          or find me on
+          <a href="https://linkedin.com/in/example" target="_blank" rel="noopener noreferrer">
+            LinkedIn<span class="visually-hidden"> (opens in a new tab)</span>
+          </a>.
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Jordan Ellis. Built with semantic HTML5.</p>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      &nbsp;&middot;&nbsp;
+      <a href="about.html">About</a>
+      &nbsp;&middot;&nbsp;
+      <a href="projects.html">Projects</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

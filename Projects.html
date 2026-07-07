@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Projects — Jordan Ellis</title>
+  <meta name="description" content="Case studies of accessible front-end projects by Jordan Ellis, including an ARIA-driven design system, a screen-reader test suite, and a keyboard-first data table.">
+  <meta name="author" content="Jordan Ellis">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://example.com/projects.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects — Jordan Ellis">
+  <meta property="og:description" content="Case studies of accessible front-end projects by Jordan Ellis.">
+  <meta property="og:url" content="https://example.com/projects.html">
+  <meta property="og:image" content="https://example.com/assets/og-image.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects — Jordan Ellis">
+  <meta name="twitter:description" content="Case studies of accessible front-end projects by Jordan Ellis.">
+
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <div>
+        <a class="brand" href="index.html">
+          Jordan Ellis
+          <span>Front-End Developer</span>
+        </a>
+
+        <button type="button" class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false">
+          Menu
+        </button>
+
+        <nav class="primary-nav" id="primary-navigation" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="social-links" aria-label="Social media">
+        <a href="https://github.com/example" target="_blank" rel="noopener noreferrer">
+          GitHub<span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a href="https://linkedin.com/in/example" target="_blank" rel="noopener noreferrer">
+          LinkedIn<span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section aria-labelledby="projects-heading">
+        <p class="eyebrow">Projects</p>
+        <h1 id="projects-heading">Case studies in accessible engineering.</h1>
+        <p class="lede">
+          Three projects, each solving a different accessibility problem:
+          a component library, a testing pipeline, and a single hard
+          interaction pattern done right.
+        </p>
+      </section>
+
+      <div class="index-rule">01 &mdash; Design system</div>
+
+      <article aria-labelledby="design-system-heading" id="design-system">
+        <h2 id="design-system-heading">Accessible Design System</h2>
+        <p>
+          A shared component library adopted across four product teams.
+          Every component ships with documented keyboard behavior, ARIA
+          roles, and a passing axe-core audit before it's added to the
+          library.
+        </p>
+        <ul class="tag-list">
+          <li>HTML5</li>
+          <li>ARIA</li>
+          <li>CSS custom properties</li>
+          <li>Storybook</li>
+        </ul>
+        <p>
+          <strong>Outcome:</strong> reduced accessibility-related bug
+          reports across dependent products by roughly two-thirds within
+          two release cycles.
+        </p>
+      </article>
+
+      <div class="index-rule">02 &mdash; Test suite</div>
+
+      <article aria-labelledby="test-suite-heading" id="test-suite">
+        <h2 id="test-suite-heading">Screen-Reader Test Suite</h2>
+        <p>
+          An automated pipeline that scripts NVDA and VoiceOver against
+          staging builds on every pull request, flagging missing labels,
+          broken landmark structure, and focus-order regressions before
+          a human reviewer ever opens the page.
+        </p>
+        <ul class="tag-list">
+          <li>Node.js</li>
+          <li>GitHub Actions</li>
+          <li>axe-core</li>
+        </ul>
+        <p>
+          <strong>Outcome:</strong> caught regressions in code review
+          instead of in production, cutting post-release accessibility
+          fixes to nearly zero.
+        </p>
+      </article>
+
+      <div class="index-rule">03 &mdash; Data table</div>
+
+      <article aria-labelledby="data-table-heading" id="data-table">
+        <h2 id="data-table-heading">Keyboard-First Data Table</h2>
+        <p>
+          A sortable, filterable table fully operable without a mouse.
+          Column sorting uses roving <code>tabindex</code>, and an
+          <code>aria-live</code> region announces the new sort order and
+          result count after every change.
+        </p>
+        <ul class="tag-list">
+          <li>JavaScript</li>
+          <li>ARIA live regions</li>
+          <li>Progressive enhancement</li>
+        </ul>
+        <p>
+          <strong>Outcome:</strong> the pattern was adopted as the
+          reference implementation in the team's design system.
+        </p>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Jordan Ellis. Built with semantic HTML5.</p>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      &nbsp;&middot;&nbsp;
+      <a href="about.html">About</a>
+      &nbsp;&middot;&nbsp;
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

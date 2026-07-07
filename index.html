@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Jordan Ellis — Front-End Developer &amp; Accessibility Advocate</title>
+  <meta name="description" content="Portfolio of Jordan Ellis, a front-end developer specializing in accessible, semantic web experiences. Explore projects, skills, and get in touch.">
+  <meta name="author" content="Jordan Ellis">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://example.com/index.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jordan Ellis — Front-End Developer & Accessibility Advocate">
+  <meta property="og:description" content="Portfolio of Jordan Ellis, a front-end developer specializing in accessible, semantic web experiences.">
+  <meta property="og:url" content="https://example.com/index.html">
+  <meta property="og:image" content="https://example.com/assets/og-image.jpg">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jordan Ellis — Front-End Developer & Accessibility Advocate">
+  <meta name="twitter:description" content="Portfolio of Jordan Ellis, a front-end developer specializing in accessible, semantic web experiences.">
+  <meta name="twitter:image" content="https://example.com/assets/og-image.jpg">
+
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JSON-LD structured data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jordan Ellis",
+    "jobTitle": "Front-End Developer",
+    "url": "https://example.com/index.html",
+    "sameAs": [
+      "https://github.com/example",
+      "https://linkedin.com/in/example"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <div>
+        <a class="brand" href="index.html">
+          Jordan Ellis
+          <span>Front-End Developer</span>
+        </a>
+
+        <button type="button" class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false">
+          Menu
+        </button>
+
+        <nav class="primary-nav" id="primary-navigation" aria-label="Primary">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="social-links" aria-label="Social media">
+        <a href="https://github.com/example" target="_blank" rel="noopener noreferrer">
+          GitHub<span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+        <a href="https://linkedin.com/in/example" target="_blank" rel="noopener noreferrer">
+          LinkedIn<span class="visually-hidden"> (opens in a new tab)</span>
+        </a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section aria-labelledby="hero-heading">
+        <p class="eyebrow">Portfolio — 2026</p>
+        <h1 id="hero-heading">I build interfaces that work for everyone, on every input.</h1>
+        <p class="lede">
+          I'm a front-end developer focused on semantic HTML, WCAG-compliant
+          accessibility, and interfaces that hold up under a keyboard, a
+          screen reader, or a mouse. This is a working skeleton of my
+          portfolio &mdash; structured first, styled second.
+        </p>
+        <p>
+          <a class="btn btn-primary" href="projects.html">View my projects</a>
+          <a class="btn" href="contact.html" style="margin-left: 0.75rem;">Get in touch</a>
+        </p>
+      </section>
+
+      <div class="index-rule">Featured work</div>
+
+      <section aria-labelledby="featured-heading">
+        <h2 id="featured-heading" class="visually-hidden">Featured projects</h2>
+        <div class="card-grid">
+
+          <article class="card">
+            <h3>Accessible Design System</h3>
+            <p>
+              A component library built around semantic markup and ARIA
+              patterns, audited against WCAG 2.2 AA at every release.
+            </p>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>ARIA</li>
+              <li>CSS</li>
+            </ul>
+            <a class="card-link" href="projects.html#design-system">
+              Read the case study <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <article class="card">
+            <h3>Screen-Reader Test Suite</h3>
+            <p>
+              An automated pipeline that runs NVDA and VoiceOver scripts
+              against staging builds before every deploy.
+            </p>
+            <ul class="tag-list">
+              <li>Node.js</li>
+              <li>Testing</li>
+              <li>a11y</li>
+            </ul>
+            <a class="card-link" href="projects.html#test-suite">
+              Read the case study <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <article class="card">
+            <h3>Keyboard-First Data Table</h3>
+            <p>
+              A sortable, filterable table component fully operable without
+              a mouse, with roving tabindex and live region announcements.
+            </p>
+            <ul class="tag-list">
+              <li>JavaScript</li>
+              <li>ARIA</li>
+              <li>UX</li>
+            </ul>
+            <a class="card-link" href="projects.html#data-table">
+              Read the case study <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+        </div>
+      </section>
+
+      <div class="index-rule">Approach</div>
+
+      <section aria-labelledby="approach-heading">
+        <h2 id="approach-heading">Structure before style</h2>
+        <p class="lede">
+          Every page in this portfolio starts as plain, valid HTML: one
+          <code>&lt;h1&gt;</code> per page, landmarks for
+          <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>,
+          <code>&lt;main&gt;</code>, and <code>&lt;footer&gt;</code>, and a
+          logical heading order that a screen reader can navigate without
+          the styling loaded at all.
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Jordan Ellis. Built with semantic HTML5.</p>
+    <nav aria-label="Footer">
+      <a href="about.html">About</a>
+      &nbsp;&middot;&nbsp;
+      <a href="projects.html">Projects</a>
+      &nbsp;&middot;&nbsp;
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
